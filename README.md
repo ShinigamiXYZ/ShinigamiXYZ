@@ -18,7 +18,23 @@ I read other people's code for a living. Sometimes they even thank me.
 - 🔧 Shows up with the patch, not just the bad news
 - 🏃 Runs. Mostly away from outdated WordPress plugins.
 
-### `> toolbox`
+### `> ls ~/toolbox`
+
+```text
+~/toolbox  (a Kali container, because my host OS deserves better)
+├── recon/       subfinder · dnsx · httpx · katana · naabu · nmap · whatweb · wafw00f · gowitness
+├── web/         burp · ffuf · feroxbuster · nuclei · sqlmap · arjun · nikto · wpscan · jwt_tool · interactsh
+├── wordlists/   seclists · rockyou (yes, still)
+├── transport/   testssl.sh · ssh-audit · trivy
+├── code/        semgrep · gitleaks · searchsploit · composer
+├── forensics/   binwalk · foremost · volatility3 · tshark · exiftool · oletools · pdfid · pdf-parser
+├── stego/       steghide · stegseek · zsteg · zbar
+├── cracking/    john · hashcat (on an integrated GPU, pray for me) · hashid · name-that-hash
+├── reversing/   ghidra · radare2 · gdb · pwntools · checksec · ltrace · strace
+├── decoding/    CyberChef (offline) · dCode
+├── glue/        jq · yq · curl · dig · whois · 7zip
+└── brain/       llama.cpp on Vulkan, also on the integrated GPU, also pray for me
+```
 
 **Breaking things**
 
@@ -35,7 +51,7 @@ I read other people's code for a living. Sometimes they even thank me.
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-161B22?style=for-the-badge&logo=digitalocean&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-161B22?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-**Writing things that will get broken**
+**Building things, then trying to break them**
 
 ![PHP](https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-161B22?style=for-the-badge&logo=laravel&logoColor=white)
