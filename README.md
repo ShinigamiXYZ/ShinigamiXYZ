@@ -57,9 +57,3 @@ I read other people's code for a living. Sometimes they even thank me.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ---
-
-<div align="center">
-
-<sub> Catch me online or on Strava. </sub>
-
-</div>
