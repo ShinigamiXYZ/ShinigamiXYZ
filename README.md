@@ -36,12 +36,6 @@ I read other people's code for a living. Sometimes they even thank me.
 └── brain/       llama.cpp on Vulkan, also on the integrated GPU, also pray for me
 ```
 
-**Breaking things**
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-161B22?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-161B22?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-161B22?style=for-the-badge&logo=gnubash&logoColor=white)
-
 **Keeping things up**
 
 ![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=white)
@@ -66,6 +60,6 @@ I read other people's code for a living. Sometimes they even thank me.
 
 <div align="center">
 
-<sub>Catch me at a conference or on Strava. I'm faster at one of them.</sub>
+<sub> Catch me online or on Strava. </sub>
 
 </div>
