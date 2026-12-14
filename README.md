@@ -2,7 +2,7 @@
 
 # shinx
 
-`security · infrastructure · web · cardio`
+`security · infrastructure · web `
 
 I read other people's code for a living. Sometimes they even thank me.
 
